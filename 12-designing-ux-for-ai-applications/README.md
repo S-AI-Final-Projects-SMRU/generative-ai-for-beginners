@@ -1,4 +1,4 @@
- # Designing UX for AI Applications
+# Designing UX for AI Applications
 
 [![Designing UX for AI Applications](./images/12-lesson-banner.png?WT.mc_id=academic-105485-koreyst)](https://youtu.be/VKbCejSICA8?si=MKj7GQYHfXRZyWW6)
 
