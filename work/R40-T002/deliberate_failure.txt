@@ -1,0 +1,54 @@
+.F.F...F.
+======================================================================
+FAIL: test_lowercasing_matches_mixed_case_query (test_wrong.TestBoundaryCases.test_lowercasing_matches_mixed_case_query)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 23, in test_lowercasing_matches_mixed_case_query
+    self.assertEqual(search("RED Apple"), ["B", "A"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['A', 'B'] != ['B', 'A']
+
+First differing element 0:
+'A'
+'B'
+
+- ['A', 'B']
++ ['B', 'A']
+
+======================================================================
+FAIL: test_tie_is_broken_by_document_id (test_wrong.TestBoundaryCases.test_tie_is_broken_by_document_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 27, in test_tie_is_broken_by_document_id
+    self.assertEqual(search("apple", docs), ["B", "A"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['A', 'B'] != ['B', 'A']
+
+First differing element 0:
+'A'
+'B'
+
+- ['A', 'B']
++ ['B', 'A']
+
+======================================================================
+FAIL: test_red_apple_ranks_a_before_b (test_wrong.TestNormalSearch.test_red_apple_ranks_a_before_b)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 8, in test_red_apple_ranks_a_before_b
+    self.assertEqual(search("red apple"), ["B", "A"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['A', 'B'] != ['B', 'A']
+
+First differing element 0:
+'A'
+'B'
+
+- ['A', 'B']
++ ['B', 'A']
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (failures=3)
+exit code: 1
