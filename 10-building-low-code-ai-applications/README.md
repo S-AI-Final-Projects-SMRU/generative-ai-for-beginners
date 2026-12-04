@@ -271,3 +271,15 @@ After completing this lesson, check out our [Generative AI Learning collection](
 Want to customize and get more out of Copilot? Explore [Awesome Copilot](https://github.com/github/awesome-copilot?WT.mc_id=academic-105485-koreyst) — a community-contributed collection of instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 
 Head over to Lesson 11 where we will look at how to [integrate Generative AI with Function Calling](../11-integrating-with-function-calling/README.md?WT.mc_id=academic-105485-koreyst)!
+
+## Applied example: decision table for choosing an approach (R40-T003)
+
+A lab simulation that maps three input scenarios (normal, boundary, missing information) to one decision each, with a rationale tied to this lesson. It is a simplified reading of the lesson, not a complete method for choosing an approach.
+
+- Example: [applied-labs/r40-t003/example.py](./applied-labs/r40-t003/example.py)
+- Tests: [applied-labs/r40-t003/test_example.py](./applied-labs/r40-t003/test_example.py)
+- Run: `python3 10-building-low-code-ai-applications/applied-labs/r40-t003/example.py`
+- Expected output: `use_prebuilt_invoice_model`
+- Check: `python3 -m unittest discover -s 10-building-low-code-ai-applications/applied-labs/r40-t003 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No Power Platform, AI Builder, Dataverse, or network call is used, and the example makes no claim about model accuracy.
