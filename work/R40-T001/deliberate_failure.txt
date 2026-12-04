@@ -1,0 +1,27 @@
+F.F..
+======================================================================
+FAIL: test_error_keeps_received_text_with_marker (test_wrong.TestErrorRecovery.test_error_keeps_received_text_with_marker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 21, in test_error_keeps_received_text_with_marker
+    self.assertTrue(result.text.startswith("Wrong text"))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_two_chunks_append_in_order (test_wrong.TestNormalStream.test_two_chunks_append_in_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 9, in test_two_chunks_append_in_order
+    self.assertEqual(result.text, "Wrong text")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Hello, world.' != 'Wrong text'
+- Hello, world.
++ Wrong text
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=2)
+exit code: 1
