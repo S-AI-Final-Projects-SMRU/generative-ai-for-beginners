@@ -1,0 +1,18 @@
+...F.
+======================================================================
+FAIL: test_each_scenario_matches_published_decision (test_wrong.TestDecisionTable.test_each_scenario_matches_published_decision) (scenario='normal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 39, in test_each_scenario_matches_published_decision
+    self.assertEqual(decide(facts), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'use_prebuilt_invoice_model' != 'use_custom_ai_builder_model'
+- use_prebuilt_invoice_model
++ use_custom_ai_builder_model
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1

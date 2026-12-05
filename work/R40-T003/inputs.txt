@@ -1,0 +1,19 @@
+Scenario inputs and expected decisions:
+
+normal:
+  has_standard_format = True
+  needs_custom_fields = False
+  volume_known = True
+  expected: use_prebuilt_invoice_model
+
+boundary:
+  has_standard_format = False
+  needs_custom_fields = True
+  volume_known = True
+  expected: use_custom_ai_builder_model
+
+missing_information:
+  has_standard_format = True
+  needs_custom_fields = None
+  volume_known = True
+  expected: gather_missing_facts
