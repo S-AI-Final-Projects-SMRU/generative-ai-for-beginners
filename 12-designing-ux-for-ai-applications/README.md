@@ -111,6 +111,18 @@ Take any AI apps you've built so far, consider implementing the below steps in y
 
 - **Control:** Give the user control of the data they provide to the application. Implement a way a user can opt-in and opt-out of data collection in the AI application.
 
+## Applied example: streaming message states (R40-T001)
+
+A local, simulated example of one AI response moving through pending, streaming, complete, and error states, with a stable message ID. It shows how an interface can keep partial text when a response fails.
+
+- Example: [applied-labs/r40-t001/example.py](./applied-labs/r40-t001/example.py)
+- Tests: [applied-labs/r40-t001/test_example.py](./applied-labs/r40-t001/test_example.py)
+- Run: `python3 12-designing-ux-for-ai-applications/applied-labs/r40-t001/example.py`
+- Expected output: `msg-1 [complete] Hello, world.`
+- Check: `python3 -m unittest discover -s 12-designing-ux-for-ai-applications/applied-labs/r40-t001 -p "test_*.py"`
+
+**Scope and limits:** this is a simulation. Chunks are fixed fixtures supplied by the caller, not output from a model. No network, model download, paid service, or hardware is used, and the example says nothing about real streaming performance or model quality.
+
 <!-- ## [Post-lecture quiz](quiz-url) -->
 
 ## Continue Your Learning!
