@@ -1,0 +1,11 @@
+Fixture documents:
+A = "red apple"
+B = "green apple"
+C = "blue sky"
+
+Queries and expected results:
+"red apple" -> ['A', 'B']
+"ocean"     -> []
+""          -> ValueError
+"   "       -> ValueError
+None        -> ValueError

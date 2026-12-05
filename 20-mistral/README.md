@@ -369,3 +369,15 @@ print(len(tokens))
 ## Learning does not stop here, continue the journey
 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
+
+## Applied example: lexical retrieval test double (R40-T002)
+
+A tiny retriever over three local documents, used to illustrate the ranking and empty-result steps of retrieval. It is a **lexical test double, not a production vector search**: it scores documents by shared lowercase words, with no embeddings, no model, and no semantic matching.
+
+- Example: [applied-labs/r40-t002/example.py](./applied-labs/r40-t002/example.py)
+- Tests: [applied-labs/r40-t002/test_example.py](./applied-labs/r40-t002/test_example.py)
+- Run: `python3 20-mistral/applied-labs/r40-t002/example.py`
+- Expected output: `['A', 'B']` then `[]`
+- Check: `python3 -m unittest discover -s 20-mistral/applied-labs/r40-t002 -p "test_*.py"`
+
+**Scope and limits:** the fixture is three documents. No Foundry, Mistral model, Hugging Face download, or network call is used, and the example says nothing about real retrieval quality.
