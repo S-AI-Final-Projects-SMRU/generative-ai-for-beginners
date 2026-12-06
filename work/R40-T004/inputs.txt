@@ -1,0 +1,16 @@
+Fixture documents:
+A = "red apple"
+B = "green apple"
+C = "blue sky"
+
+Queries and expected results:
+"red apple" -> ['A', 'B']
+"ocean"     -> []
+"RED Apple" -> ['A', 'B']
+""          -> ValueError
+
+Trace for "red apple" (expected):
+query_words: ['apple', 'red']
+scores: A=2, B=1, C=0
+kept: ['A', 'B']
+final: ['A', 'B']
