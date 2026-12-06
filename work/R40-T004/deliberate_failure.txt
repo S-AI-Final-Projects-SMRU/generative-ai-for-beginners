@@ -1,0 +1,38 @@
+.F.F....
+======================================================================
+FAIL: test_lowercasing_matches_mixed_case_query (test_wrong.TestSearchFixture.test_lowercasing_matches_mixed_case_query)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 14, in test_lowercasing_matches_mixed_case_query
+    self.assertEqual(search("RED Apple"), ["B", "A"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['A', 'B'] != ['B', 'A']
+
+First differing element 0:
+'A'
+'B'
+
+- ['A', 'B']
++ ['B', 'A']
+
+======================================================================
+FAIL: test_red_apple_ranks_a_before_b (test_wrong.TestSearchFixture.test_red_apple_ranks_a_before_b)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 8, in test_red_apple_ranks_a_before_b
+    self.assertEqual(search("red apple"), ["B", "A"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['A', 'B'] != ['B', 'A']
+
+First differing element 0:
+'A'
+'B'
+
+- ['A', 'B']
++ ['B', 'A']
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=2)
+exit code: 1
