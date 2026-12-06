@@ -258,3 +258,15 @@ Congratulations for completing the lesson 👏.
 ## Learning does not stop here, continue the Journey
 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
+
+## Applied example: retrieval trace and invariant (R40-T004)
+
+A lab simulation of the retrieval stage in RAG. It searches three local documents, records the intermediate state of each step, and checks that the final output follows from that state. It is a **lexical test double, not a production vector search**: there are no embeddings, no vector index, and no LLM.
+
+- Example: [applied-labs/r40-t004/example.py](./applied-labs/r40-t004/example.py)
+- Tests: [applied-labs/r40-t004/test_example.py](./applied-labs/r40-t004/test_example.py)
+- Run: `python3 15-rag-and-vector-databases/applied-labs/r40-t004/example.py`
+- Expected output: `['A', 'B']` then `[]`
+- Check: `python3 -m unittest discover -s 15-rag-and-vector-databases/applied-labs/r40-t004 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No Azure OpenAI, Azure AI Search, Cosmos DB, embeddings, or network call is used, and the example says nothing about retrieval quality.
