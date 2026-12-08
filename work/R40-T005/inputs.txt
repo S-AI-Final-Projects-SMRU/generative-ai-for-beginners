@@ -1,0 +1,16 @@
+Launch configurations and expected results:
+
+valid:
+  command = "python"
+  args = ["server.py"]
+  env = {"API_KEY": "secret-value"}
+  expected: recorded, not launched; summary env = {"API_KEY": "<redacted>"}
+
+missing command:
+  args = ["server.py"]
+  expected: ConfigError ("command is required")
+
+single string args:
+  command = "python"
+  args = "server.py"
+  expected: ConfigError ("args must be a list of strings, not a single string")
