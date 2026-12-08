@@ -16,6 +16,11 @@ class ChunkRejected(Exception):
     """Raised when a chunk arrives after the message is already finished."""
 
 
+def append_text(current_text, chunk):
+    """The one extracted responsibility: add a chunk to the text so far."""
+    return current_text + chunk
+
+
 class Message:
     def __init__(self, message_id):
         self.id = message_id
@@ -26,7 +31,7 @@ class Message:
         if self.state in (COMPLETE, ERROR):
             raise ChunkRejected(f"message {self.id} is {self.state}; chunk rejected")
         self.state = STREAMING
-        self.text += chunk
+        self.text = append_text(self.text, chunk)
 
     def complete(self):
         if self.state in (COMPLETE, ERROR):
