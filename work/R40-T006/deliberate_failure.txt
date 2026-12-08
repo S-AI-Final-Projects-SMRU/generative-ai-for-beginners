@@ -1,0 +1,18 @@
+.....F
+======================================================================
+FAIL: test_two_chunks_append_in_order (test_wrong.TestContract.test_two_chunks_append_in_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 11, in test_two_chunks_append_in_order
+    self.assertEqual(result.text, "Hello, there.")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Hello, world.' != 'Hello, there.'
+- Hello, world.
++ Hello, there.
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1
