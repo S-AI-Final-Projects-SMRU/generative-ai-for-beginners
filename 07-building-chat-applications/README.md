@@ -183,3 +183,16 @@ See [assignment](./python?WT.mc_id=academic-105485-koreyst). It will take you th
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
 
 Head over to Lesson 8 to see how you can start [building search applications](../08-building-search-applications/README.md?WT.mc_id=academic-105485-koreyst)!
+
+## Applied example: chat message streaming state (R40-T006)
+
+A lab simulation of one chat message moving through pending, streaming, complete, and error states, with a stable message ID. The baseline was written first, then one responsibility was extracted, and the tests show the two versions give identical results on the same inputs.
+
+- Example: [applied-labs/r40-t006/example.py](./applied-labs/r40-t006/example.py)
+- Baseline: [applied-labs/r40-t006/baseline.py](./applied-labs/r40-t006/baseline.py)
+- Tests: [applied-labs/r40-t006/test_example.py](./applied-labs/r40-t006/test_example.py)
+- Run: `python3 07-building-chat-applications/applied-labs/r40-t006/example.py`
+- Expected output: `msg-1 [complete] Hello, world.`
+- Check: `python3 -m unittest discover -s 07-building-chat-applications/applied-labs/r40-t006 -p "test_*.py"`
+
+**Scope and limits:** simulation only. Chunks are fixed fixtures, not model output. No chat service, API, network call, or model is used, and the example says nothing about real chat performance.
