@@ -634,3 +634,16 @@ You just used the self-refine technique in the assignment. Take any program you 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
 
 Head over to Lesson 6 where we will apply our knowledge of Prompt Engineering by [building text generation apps](../06-text-generation-apps/README.md?WT.mc_id=academic-105485-koreyst)
+
+## Applied example: template rendering with validation (R40-T007)
+
+A lab simulation of the template step of prompt building. It fills declared variables into a fixed instruction template, rejects missing and unknown keys, and inserts user values as literal text. Templating alone does not prevent prompt injection.
+
+- Example: [applied-labs/r40-t007/example.py](./applied-labs/r40-t007/example.py)
+- Tests: [applied-labs/r40-t007/test_example.py](./applied-labs/r40-t007/test_example.py)
+- Worked input-to-output explanation: [applied-labs/r40-t007/README.md](./applied-labs/r40-t007/README.md)
+- Run: `python3 05-advanced-prompts/applied-labs/r40-t007/example.py`
+- Expected output: `Write a short greeting for Asha about photosynthesis.`
+- Check: `python3 -m unittest discover -s 05-advanced-prompts/applied-labs/r40-t007 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No model, API, or network call is used. Templating alone does not prevent prompt injection.
