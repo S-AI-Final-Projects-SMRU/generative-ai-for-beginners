@@ -1,0 +1,34 @@
+..F....F
+======================================================================
+FAIL: test_name_and_topic_render_supplied_values (test_wrong.TestRendering.test_name_and_topic_render_supplied_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 9, in test_name_and_topic_render_supplied_values
+    self.assertEqual(result, "Write a short greeting for Asha about gravity.")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Write a short greeting for Asha about photosynthesis.' != 'Write a short greeting for Asha about gravity.'
+- Write a short greeting for Asha about photosynthesis.
+?                                       ^^^ -- -------
++ Write a short greeting for Asha about gravity.
+?                                       ^^^^^
+
+
+======================================================================
+FAIL: test_worked_example_output_matches_readme (test_wrong.TestWorkedExampleRegression.test_worked_example_output_matches_readme)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 39, in test_worked_example_output_matches_readme
+    self.assertEqual(result, "Write a short greeting for Asha about gravity.")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Write a short greeting for Asha about photosynthesis.' != 'Write a short greeting for Asha about gravity.'
+- Write a short greeting for Asha about photosynthesis.
+?                                       ^^^ -- -------
++ Write a short greeting for Asha about gravity.
+?                                       ^^^^^
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=2)
+exit code: 1
