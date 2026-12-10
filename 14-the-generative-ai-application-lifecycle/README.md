@@ -85,3 +85,15 @@ Amazing, now learn more about how we structure an application to use the concept
 ](https://www.youtube.com/watch?v=DdOylyrTOWg)
 
 Now, check Lesson 15, to understand how [Retrieval Augmented Generation and Vector Databases](../15-rag-and-vector-databases/README.md?WT.mc_id=academic-105485-koreyst) impact Generative AI and to make more engaging Applications!
+
+## Applied example: launch configuration validation (R40-T005)
+
+A lab simulation of the operations side of the lifecycle. It validates a local server-launch configuration, produces a redacted summary, and passes the result to a launcher interface. The local adapter records calls and never starts a process.
+
+- Example: [applied-labs/r40-t005/example.py](./applied-labs/r40-t005/example.py)
+- Tests: [applied-labs/r40-t005/test_example.py](./applied-labs/r40-t005/test_example.py)
+- Run: `python3 14-the-generative-ai-application-lifecycle/applied-labs/r40-t005/example.py`
+- Expected output: `recorded, not launched`, then the redacted summary
+- Check: `python3 -m unittest discover -s 14-the-generative-ai-application-lifecycle/applied-labs/r40-t005 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No process is launched, and no real service, cloud resource, or network call is used. The rules are this example's own, not stated in the lesson, and the example says nothing about how a real service behaves.

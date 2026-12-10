@@ -1,0 +1,17 @@
+..F.....
+======================================================================
+FAIL: test_env_values_are_redacted (test_wrong.TestRedaction.test_env_values_are_redacted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 31, in test_env_values_are_redacted
+    self.assertEqual(summary["env"], {"API_KEY": "secret-value"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'API_KEY': '<redacted>'} != {'API_KEY': 'secret-value'}
+- {'API_KEY': '<redacted>'}
++ {'API_KEY': 'secret-value'}
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1
