@@ -1,0 +1,16 @@
+Template:
+Write a short greeting for {{name}} about {{topic}}.
+Declared variables: name, topic
+
+Inputs and expected outputs:
+{"name": "Asha", "topic": "photosynthesis"}
+  expected: Write a short greeting for Asha about photosynthesis.
+
+{"name": "{{topic}}", "topic": "rivers"}
+  expected: Write a short greeting for {{topic}} about rivers.
+
+{"name": "Asha"}
+  expected: TemplateError (missing values: topic)
+
+{"name": "Asha", "topic": "rivers", "role": "teacher"}
+  expected: TemplateError (unknown keys: role)
