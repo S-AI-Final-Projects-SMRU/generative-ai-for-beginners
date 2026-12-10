@@ -1,0 +1,9 @@
+Fixture chunk lists:
+["Hello, ", "world."]   expected text "Hello, world.", state complete
+["Hello, ", "world.", "more"], fail_after=2   expected state error, text starts "Hello, world.", contains "[response interrupted]"
+["a"]                   used in before/after equivalence
+[]                      used in before/after equivalence
+
+Chunk after complete: expected ChunkRejected
+append_text("", "Hello, ")        expected "Hello, "
+append_text("Hello, ", "world.")  expected "Hello, world."
