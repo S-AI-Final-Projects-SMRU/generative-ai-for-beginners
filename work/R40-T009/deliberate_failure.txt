@@ -1,0 +1,21 @@
+.....F....
+======================================================================
+FAIL: test_multiply_two_and_three_is_six (test_wrong.TestResults.test_multiply_two_and_three_is_six)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 11, in test_multiply_two_and_three_is_six
+    self.assertEqual(dispatch({"tool": "multiply", "args": {"a": 2, "b": 3}}), {"ok": True, "result": 7})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'ok': True, 'result': 6} != {'ok': True, 'result': 7}
+- {'ok': True, 'result': 6}
+?                        ^
+
++ {'ok': True, 'result': 7}
+?                        ^
+
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1
