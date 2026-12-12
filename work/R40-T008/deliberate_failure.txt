@@ -1,0 +1,26 @@
+.....F...
+======================================================================
+FAIL: test_255_maps_to_one (test_wrong.TestShapeAndNormalize.test_255_maps_to_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test_wrong.py", line 21, in test_255_maps_to_one
+    self.assertEqual(normalized, [[[0.5]]])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[[1.0]]] != [[[0.5]]]
+
+First differing element 0:
+[[1.0]]
+[[0.5]]
+
+- [[[1.0]]]
+?    ^ ^
+
++ [[[0.5]]]
+?    ^ ^
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1

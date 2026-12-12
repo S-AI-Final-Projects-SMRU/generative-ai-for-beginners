@@ -1,0 +1,13 @@
+Valid batch:
+[[[0, 255], [128, 64]]]
+  expected shape (1, 2, 2); normalized [[[0.0, 1.0], [0.5019607843137255, 0.25098039215686274]]]
+
+Invalid batches (expected BatchError, batch rejected whole):
+[[[-1, 0]]]          negative pixel
+[[[256, 0]]]         pixel above 255
+[[["red", 0]]]       non-numeric pixel
+[[[0, 1], [2]]]      ragged rows
+
+Failure then recovery:
+[[[300, 0], [0, 0]]]  rejected with BatchError
+then [[[0, 255], [128, 64]]]  succeeds, shape (1, 2, 2)
