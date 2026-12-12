@@ -241,3 +241,16 @@ To continue your learning of AI Agents you can build with Microsoft Agent Framew
 ## Learning does not stop here, continue the Journey
 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
+
+## Applied example: typed tool dispatch (R40-T009)
+
+A local contract fixture of the dispatch step in an agent. A JSON-style request names a tool and its arguments. The dispatcher runs only allowlisted tools (`add`, `multiply`), checks that the arguments are numbers, and returns a structured result or error. It is not an MCP transport or a real agent framework, and no model chooses the tool.
+
+- Example: [applied-labs/r40-t009/example.py](./applied-labs/r40-t009/example.py)
+- Tests: [applied-labs/r40-t009/test_example.py](./applied-labs/r40-t009/test_example.py)
+- Lab notes and configuration results: [applied-labs/r40-t009/README.md](./applied-labs/r40-t009/README.md)
+- Run: `python3 17-ai-agents/applied-labs/r40-t009/example.py`
+- Expected output: `{'ok': True, 'result': 5}` then `{'ok': True, 'result': 6}`
+- Check: `python3 -m unittest discover -s 17-ai-agents/applied-labs/r40-t009 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No model, network call, MCP server, or agent framework is used, and the example says nothing about how any model chooses tools.
