@@ -1,0 +1,25 @@
+Input facts and expected decisions:
+
+normal:
+  has_standard_format = True
+  needs_custom_fields = False
+  volume_known = True
+  expected: use_prebuilt_invoice_model
+
+boundary:
+  has_standard_format = True
+  needs_custom_fields = True
+  volume_known = True
+  expected: use_custom_ai_builder_model
+
+missing information:
+  has_standard_format = True
+  needs_custom_fields = None
+  volume_known = True
+  expected: gather_missing_facts
+
+Applied questions:
+Q1 predict: normal facts -> use_prebuilt_invoice_model
+Q2 diagnose: missing volume_known -> gather_missing_facts (not guessed)
+Q3 boundary policy: standard format + custom fields -> use_custom_ai_builder_model
+
