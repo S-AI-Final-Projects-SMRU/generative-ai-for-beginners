@@ -189,3 +189,16 @@ Also work through the notebooks in [python/](./python) (`aoai-assignment.ipynb` 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to keep leveling up your Generative AI knowledge!
 
 Head to lesson 10 to keep learning.
+
+## Applied example: batch shape check and normalization (R40-T008)
+
+A lab simulation of input checking before an image pipeline. It validates a synthetic batch of images, rejects invalid pixels with an error, and scales valid pixels from 0..255 to 0..1 without changing the batch shape. The lesson does not define these rules; they are this example's own.
+
+- Example: [applied-labs/r40-t008/example.py](./applied-labs/r40-t008/example.py)
+- Tests: [applied-labs/r40-t008/test_example.py](./applied-labs/r40-t008/test_example.py)
+- Lab notes and failure-and-recovery demo: [applied-labs/r40-t008/README.md](./applied-labs/r40-t008/README.md)
+- Run: `python3 09-building-image-applications/applied-labs/r40-t008/example.py`
+- Expected output: `(1, 2, 2)` then the normalized batch
+- Check: `python3 -m unittest discover -s 09-building-image-applications/applied-labs/r40-t008 -p "test_*.py"`
+
+**Scope and limits:** simulation only. Batches are Python lists, not image files. No image library, model, API, or network call is used, and the example says nothing about model quality.
