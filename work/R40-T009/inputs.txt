@@ -1,0 +1,14 @@
+Valid requests:
+{"tool": "add", "args": {"a": 2, "b": 3}}       expected {'ok': True, 'result': 5}
+{"tool": "multiply", "args": {"a": 2, "b": 3}}  expected {'ok': True, 'result': 6}
+
+Structured errors (expected):
+{"tool": "delete_all", "args": {"a": 1, "b": 2}}  unknown_tool
+{"tool": "add", "args": {"a": "2", "b": 3}}       bad_args (string argument)
+{"tool": "add", "args": {"a": True, "b": 3}}      bad_args (boolean is not a number)
+{"tool": "add"}                                   bad_args (missing args)
+
+Three configurations (fixed pattern: every other request is the invalid string-argument one):
+batch 1:   correct 1, errors 0
+batch 10:  correct 5, errors 5
+batch 100: correct 50, errors 50
