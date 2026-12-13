@@ -21,7 +21,7 @@ Answer: `use_prebuilt_invoice_model`. The format is standard and no custom field
 Check: `test_q1_predict_output`
 
 **Q2. Diagnose a failure.** Why does the missing-information case return `gather_missing_facts`?
-Answer: `volume_known` is `None`, so the rule stops before guessing. Treating the missing fact as `False` would wrongly return the prebuilt model.
+Answer: needs_custom_fields is None, so the rule stops before guessing. Treating it as False would wrongly return the prebuilt model. volume_known is also a required fact: a missing volume must stop the rule too.
 Check: `test_q2_diagnose_failure`
 
 **Q3. Choose a boundary policy.** A standard format with custom fields needed: prebuilt or custom?

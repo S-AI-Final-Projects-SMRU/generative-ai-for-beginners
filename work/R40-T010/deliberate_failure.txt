@@ -4,7 +4,7 @@ FAIL: test_q3_boundary_policy (test_wrong.TestAppliedQuestions.test_q3_boundary_
 Q3: A standard format but custom fields needed. Prebuilt or custom?
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/tmp/test_wrong.py", line 43, in test_q3_boundary_policy
+  File "/tmp/test_wrong.py", line 49, in test_q3_boundary_policy
     self.assertEqual(decide(BOUNDARY), PREBUILT)
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: 'use_custom_ai_builder_model' != 'use_prebuilt_invoice_model'

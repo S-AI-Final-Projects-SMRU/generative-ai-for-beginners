@@ -27,10 +27,16 @@ class TestAppliedQuestions(unittest.TestCase):
     def test_q2_diagnose_failure(self):
         """Q2: Why does the missing-information case return gather_missing_facts?
 
-        Answer: volume_known is None, so the rule stops before guessing. The
-        check verifies a missing fact is never silently treated as True or False.
+        Answer: needs_custom_fields is None, so the rule stops before guessing.
+        volume_known is a required fact too: a missing volume must also stop
+        the rule. Treating a missing fact as False would wrongly return the
+        prebuilt model, so the check asserts both directly.
         """
         self.assertEqual(decide(MISSING), GATHER)
+        for name in ("has_standard_format", "needs_custom_fields", "volume_known"):
+            with self.subTest(missing=name):
+                facts = dict(NORMAL, **{name: None})
+                self.assertEqual(decide(facts), GATHER)
         guessed = dict(MISSING, needs_custom_fields=False)
         self.assertEqual(decide(guessed), PREBUILT)
 
