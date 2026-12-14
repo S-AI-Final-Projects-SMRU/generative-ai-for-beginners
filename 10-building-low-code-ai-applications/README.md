@@ -283,3 +283,16 @@ A lab simulation that maps three input scenarios (normal, boundary, missing info
 - Check: `python3 -m unittest discover -s 10-building-low-code-ai-applications/applied-labs/r40-t003 -p "test_*.py"`
 
 **Scope and limits:** simulation only. No Power Platform, AI Builder, Dataverse, or network call is used, and the example makes no claim about model accuracy.
+
+## Applied example: scenario assessment with applied questions (R40-T010)
+
+A lab simulation of choosing an AI Builder approach. It applies a decision rule to three scenarios (normal, boundary, missing information) and answers three applied questions: predict an output, diagnose a failure, and choose a boundary policy. Each answer has a rationale and an executable check. The rule is a simplified reading of this lesson, not a complete method.
+
+- Example: [applied-labs/r40-t010/example.py](./applied-labs/r40-t010/example.py)
+- Tests: [applied-labs/r40-t010/test_example.py](./applied-labs/r40-t010/test_example.py)
+- Lab notes, decision table, and applied questions: [applied-labs/r40-t010/README.md](./applied-labs/r40-t010/README.md)
+- Run: `python3 10-building-low-code-ai-applications/applied-labs/r40-t010/example.py`
+- Expected output: `use_prebuilt_invoice_model`
+- Check: `python3 -m unittest discover -s 10-building-low-code-ai-applications/applied-labs/r40-t010 -p "test_*.py"`
+
+**Scope and limits:** simulation only. No Power Platform, AI Builder, Dataverse, or network call is used, and the example makes no claim about model accuracy.
